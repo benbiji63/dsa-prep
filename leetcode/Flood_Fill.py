@@ -1,3 +1,4 @@
+from collections import deque
 class Solution:
     def inside_image(self, p, q, X, Y):
         return not (X < 0 or X >= p or Y < 0 or Y >= q)
